@@ -1,0 +1,4 @@
+# Vivado build temporary logs
+*.jou
+*.log
+*.pb
