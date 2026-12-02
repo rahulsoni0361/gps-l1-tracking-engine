@@ -1,0 +1,266 @@
+{
+  "file": "cttc_L1_4MHz_IQ.bin",
+  "fs_hz": 4000000.0,
+  "f_if_hz": 0.0,
+  "format": "complex IQ zero-IF",
+  "doppler_step_hz": 250,
+  "snr_threshold": 3.5,
+  "all_prns": [
+    {
+      "prn": 1,
+      "detected": true,
+      "doppler_hz": 7000.0,
+      "code_phase_chips": 1019.164,
+      "code_phase_samp": 3985,
+      "snr": 8.162
+    },
+    {
+      "prn": 2,
+      "detected": false,
+      "doppler_hz": -9250.0,
+      "code_phase_chips": 806.38,
+      "code_phase_samp": 3153,
+      "snr": 1.921
+    },
+    {
+      "prn": 3,
+      "detected": false,
+      "doppler_hz": 3250.0,
+      "code_phase_chips": 705.103,
+      "code_phase_samp": 2757,
+      "snr": 2.051
+    },
+    {
+      "prn": 4,
+      "detected": false,
+      "doppler_hz": 12000.0,
+      "code_phase_chips": 113.297,
+      "code_phase_samp": 443,
+      "snr": 2.144
+    },
+    {
+      "prn": 5,
+      "detected": false,
+      "doppler_hz": 750.0,
+      "code_phase_chips": 449.353,
+      "code_phase_samp": 1757,
+      "snr": 1.935
+    },
+    {
+      "prn": 6,
+      "detected": false,
+      "doppler_hz": 4250.0,
+      "code_phase_chips": 297.437,
+      "code_phase_samp": 1163,
+      "snr": 2.112
+    },
+    {
+      "prn": 7,
+      "detected": false,
+      "doppler_hz": 8000.0,
+      "code_phase_chips": 129.409,
+      "code_phase_samp": 506,
+      "snr": 1.927
+    },
+    {
+      "prn": 8,
+      "detected": false,
+      "doppler_hz": 9750.0,
+      "code_phase_chips": 329.15,
+      "code_phase_samp": 1287,
+      "snr": 2.206
+    },
+    {
+      "prn": 9,
+      "detected": false,
+      "doppler_hz": 5250.0,
+      "code_phase_chips": 330.429,
+      "code_phase_samp": 1292,
+      "snr": 2.096
+    },
+    {
+      "prn": 10,
+      "detected": false,
+      "doppler_hz": -1000.0,
+      "code_phase_chips": 774.411,
+      "code_phase_samp": 3028,
+      "snr": 2.101
+    },
+    {
+      "prn": 11,
+      "detected": true,
+      "doppler_hz": 5500.0,
+      "code_phase_chips": 90.024,
+      "code_phase_samp": 352,
+      "snr": 6.174
+    },
+    {
+      "prn": 12,
+      "detected": false,
+      "doppler_hz": -5500.0,
+      "code_phase_chips": 45.268,
+      "code_phase_samp": 177,
+      "snr": 1.908
+    },
+    {
+      "prn": 13,
+      "detected": false,
+      "doppler_hz": 12000.0,
+      "code_phase_chips": 601.268,
+      "code_phase_samp": 2351,
+      "snr": 3.132
+    },
+    {
+      "prn": 14,
+      "detected": false,
+      "doppler_hz": -3500.0,
+      "code_phase_chips": 333.242,
+      "code_phase_samp": 1303,
+      "snr": 1.987
+    },
+    {
+      "prn": 15,
+      "detected": false,
+      "doppler_hz": -6750.0,
+      "code_phase_chips": 635.283,
+      "code_phase_samp": 2484,
+      "snr": 1.999
+    },
+    {
+      "prn": 16,
+      "detected": false,
+      "doppler_hz": 250.0,
+      "code_phase_chips": 511.5,
+      "code_phase_samp": 2000,
+      "snr": 2.164
+    },
+    {
+      "prn": 17,
+      "detected": true,
+      "doppler_hz": 10000.0,
+      "code_phase_chips": 102.3,
+      "code_phase_samp": 400,
+      "snr": 5.884
+    },
+    {
+      "prn": 18,
+      "detected": false,
+      "doppler_hz": 12000.0,
+      "code_phase_chips": 78.515,
+      "code_phase_samp": 307,
+      "snr": 2.14
+    },
+    {
+      "prn": 19,
+      "detected": false,
+      "doppler_hz": -3000.0,
+      "code_phase_chips": 334.265,
+      "code_phase_samp": 1307,
+      "snr": 2.186
+    },
+    {
+      "prn": 20,
+      "detected": true,
+      "doppler_hz": 8250.0,
+      "code_phase_chips": 319.432,
+      "code_phase_samp": 1249,
+      "snr": 5.815
+    },
+    {
+      "prn": 21,
+      "detected": false,
+      "doppler_hz": 8750.0,
+      "code_phase_chips": 527.101,
+      "code_phase_samp": 2061,
+      "snr": 2.203
+    },
+    {
+      "prn": 22,
+      "detected": false,
+      "doppler_hz": 11750.0,
+      "code_phase_chips": 224.293,
+      "code_phase_samp": 877,
+      "snr": 2.09
+    },
+    {
+      "prn": 23,
+      "detected": true,
+      "doppler_hz": 11000.0,
+      "code_phase_chips": 405.364,
+      "code_phase_samp": 1585,
+      "snr": 7.593
+    },
+    {
+      "prn": 24,
+      "detected": false,
+      "doppler_hz": 8000.0,
+      "code_phase_chips": 781.316,
+      "code_phase_samp": 3055,
+      "snr": 1.936
+    },
+    {
+      "prn": 25,
+      "detected": false,
+      "doppler_hz": -5500.0,
+      "code_phase_chips": 754.207,
+      "code_phase_samp": 2949,
+      "snr": 1.942
+    },
+    {
+      "prn": 26,
+      "detected": false,
+      "doppler_hz": 3250.0,
+      "code_phase_chips": 181.582,
+      "code_phase_samp": 710,
+      "snr": 2.08
+    },
+    {
+      "prn": 27,
+      "detected": false,
+      "doppler_hz": -2500.0,
+      "code_phase_chips": 996.402,
+      "code_phase_samp": 3896,
+      "snr": 2.218
+    },
+    {
+      "prn": 28,
+      "detected": false,
+      "doppler_hz": 11000.0,
+      "code_phase_chips": 581.575,
+      "code_phase_samp": 2274,
+      "snr": 2.26
+    },
+    {
+      "prn": 29,
+      "detected": false,
+      "doppler_hz": -10750.0,
+      "code_phase_chips": 113.297,
+      "code_phase_samp": 443,
+      "snr": 2.18
+    },
+    {
+      "prn": 30,
+      "detected": false,
+      "doppler_hz": -10500.0,
+      "code_phase_chips": 655.231,
+      "code_phase_samp": 2562,
+      "snr": 2.153
+    },
+    {
+      "prn": 31,
+      "detected": false,
+      "doppler_hz": 1000.0,
+      "code_phase_chips": 961.364,
+      "code_phase_samp": 3759,
+      "snr": 1.991
+    },
+    {
+      "prn": 32,
+      "detected": true,
+      "doppler_hz": 6500.0,
+      "code_phase_chips": 943.462,
+      "code_phase_samp": 3689,
+      "snr": 7.12
+    }
+  ]
+}

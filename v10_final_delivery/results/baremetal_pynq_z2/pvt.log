@@ -1,0 +1,24 @@
+PRN  1: bit edge e0=17 (99.5% of transitions)  bits 4949  valid subframes 17 ids [5, 1, 2, 3, 4, 4, 5, 1, 2, 3, 4, 5]  ephemeris OK
+PRN 11: bit edge e0= 2 (100.0% of transitions)  bits 4949  valid subframes 17 ids [5, 1, 2, 3, 4, 7, 5, 1, 2, 3, 4, 5]  ephemeris OK
+PRN 17: bit edge e0= 3 (91.8% of transitions)  bits 4949  valid subframes 17 ids [5, 1, 2, 3, 4, 5, 5, 1, 2, 3, 4, 5]  ephemeris OK
+PRN 20: bit edge e0=16 (93.2% of transitions)  bits 4949  valid subframes 17 ids [5, 1, 2, 3, 4, 2, 5, 1, 2, 3, 4, 5]  ephemeris OK
+PRN 23: bit edge e0= 1 (93.2% of transitions)  bits 4949  valid subframes 17 ids [5, 1, 2, 3, 4, 2, 5, 1, 2, 3, 4, 5]  ephemeris OK
+
+satellites with ephemeris + time anchor: [1, 11, 17, 20, 23]
+ t(s)        lat        lon     h(m)      dE      dN      dU  PDOP+    rms
+    6   41.27486    1.98773     62.5    15.7    -4.3   -38.3   6.08    1.1
+   16   41.27491    1.98782     52.7    23.4     1.3   -48.1   6.08    0.7
+   26   41.27489    1.98778     55.5    19.8    -1.0   -45.3   6.08    0.6
+   36   41.27489    1.98772     81.9    15.1    -1.6   -18.9   6.07    0.1
+   46   41.27485    1.98768     70.5    11.3    -5.5   -30.3   6.07    0.7
+   56   41.27481    1.98766     87.6    10.3   -10.0   -13.2   6.07    0.0
+   66   41.27478    1.98763     91.7     7.8   -12.9    -9.1   6.07    1.4
+   76   41.27485    1.98776     72.8    18.2    -5.0   -28.0   6.07    1.2
+   86   41.27481    1.98766     91.1     9.9    -9.8    -9.7   6.07    0.6
+   96   41.27484    1.98767     77.0    11.0    -6.6   -23.8   6.07    0.6
+
+93 fixes with 5 satellites
+median position  lat 41.27485  lon 1.98771  h 75.4 m
+horizontal error vs published GNSS-SDR fix: median 15.8 m  95% 21.4 m   vertical median -25.4 m
+epoch-to-epoch scatter (1 sigma): E 4.6 m  N 4.3 m  U 10.9 m
+saved .\run\pvt.csv

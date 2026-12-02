@@ -1,0 +1,52 @@
+{
+  "run": "run_20s",
+  "reference": "track_full",
+  "rule": "I2/Q2(last 100) > 4 and max|dfd| over 2nd half of run <= 20 Hz",
+  "sats": [
+    {
+      "prn": 1,
+      "epochs": 19999,
+      "i2q2": 90.2,
+      "seed_dfd_hz": 23.1,
+      "settle_epoch": 96,
+      "half2_max_dfd_hz": 2.946,
+      "half2_rms_hz": 0.68,
+      "fd_final_hz": 6997.93,
+      "passed": true
+    },
+    {
+      "prn": 11,
+      "epochs": 19999,
+      "i2q2": 66.75,
+      "seed_dfd_hz": 30.8,
+      "settle_epoch": 72,
+      "half2_max_dfd_hz": 3.702,
+      "half2_rms_hz": 0.972,
+      "fd_final_hz": 5390.56,
+      "passed": true
+    },
+    {
+      "prn": 23,
+      "epochs": 19999,
+      "i2q2": 80.96,
+      "seed_dfd_hz": -60.9,
+      "settle_epoch": 332,
+      "half2_max_dfd_hz": 4.031,
+      "half2_rms_hz": 0.804,
+      "fd_final_hz": 10828.95,
+      "passed": true
+    },
+    {
+      "prn": 32,
+      "epochs": 19999,
+      "i2q2": 103.5,
+      "seed_dfd_hz": -87.0,
+      "settle_epoch": 503,
+      "half2_max_dfd_hz": 3.685,
+      "half2_rms_hz": 0.939,
+      "fd_final_hz": 6360.09,
+      "passed": true
+    }
+  ],
+  "overall": true
+}

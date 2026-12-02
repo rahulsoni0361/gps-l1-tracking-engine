@@ -1,0 +1,9 @@
+{
+  "src": "cttc_8bit.bin",
+  "dst": "cttc_L1_4MHz_IQ.bin",
+  "convention": "read as I - jQ (same as original Pocket SDR client file)",
+  "fs_hz": 4000000.0,
+  "n_complex": 400000000,
+  "seconds": 100.0,
+  "sha256": "a314bca4fca77c578f5d8801589faf69b49d96bc3d6dbca46a487609af471274"
+}

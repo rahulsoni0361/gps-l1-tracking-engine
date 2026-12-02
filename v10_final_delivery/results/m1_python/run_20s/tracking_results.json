@@ -1,0 +1,40 @@
+{
+  "file": "cttc_L1_4MHz_IQ.bin",
+  "fs_hz": 4000000.0,
+  "f_if_hz": 0.0,
+  "format": "complex IQ zero-IF",
+  "channels": [
+    {
+      "prn": 1,
+      "cn0_mean": 50.59,
+      "pll_std_deg": 4.752,
+      "dll_std_chips": 0.062476,
+      "final_doppler_hz": 6997.928,
+      "n_epochs": 19999
+    },
+    {
+      "prn": 23,
+      "cn0_mean": 47.41,
+      "pll_std_deg": 5.747,
+      "dll_std_chips": 0.075147,
+      "final_doppler_hz": 10828.95,
+      "n_epochs": 19999
+    },
+    {
+      "prn": 32,
+      "cn0_mean": 48.18,
+      "pll_std_deg": 5.196,
+      "dll_std_chips": 0.058326,
+      "final_doppler_hz": 6360.086,
+      "n_epochs": 19999
+    },
+    {
+      "prn": 11,
+      "cn0_mean": 47.88,
+      "pll_std_deg": 6.334,
+      "dll_std_chips": 0.068356,
+      "final_doppler_hz": 5390.564,
+      "n_epochs": 19999
+    }
+  ]
+}

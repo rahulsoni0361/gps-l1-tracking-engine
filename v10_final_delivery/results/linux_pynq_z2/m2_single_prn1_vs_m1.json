@@ -1,0 +1,17 @@
+{
+  "hw": "m2_single_prn1",
+  "m1": "tracking_history.npz",
+  "rule": "hw I2/Q2(last 100) > 4 and max|fd_hw - fd_M1| over 2nd half <= 20 Hz",
+  "sats": [
+    {
+      "prn": 1,
+      "epochs": 19999,
+      "hw_i2q2": 94.41,
+      "half2_mean_dfd_hz": -1.764,
+      "half2_max_dfd_hz": 4.643,
+      "half2_rms_hz": 0.681,
+      "passed": true
+    }
+  ],
+  "overall": true
+}

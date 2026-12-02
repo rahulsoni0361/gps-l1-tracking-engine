@@ -1,0 +1,69 @@
+{
+  "iq": "cttc_L1_4MHz_IQ.bin",
+  "conj": true,
+  "t1_s": 0.0,
+  "t2_s": 20.0,
+  "sats": [
+    {
+      "prn": 1,
+      "metric": 59.91,
+      "doppler_hz": 7076.9,
+      "code_samples": 3985.351,
+      "code_phase_chips": 1019.2535
+    },
+    {
+      "prn": 23,
+      "metric": 52.99,
+      "doppler_hz": 10910.9,
+      "code_samples": 1584.979,
+      "code_phase_chips": 405.3584
+    },
+    {
+      "prn": 32,
+      "metric": 47.89,
+      "doppler_hz": 6437.0,
+      "code_samples": 3688.518,
+      "code_phase_chips": 943.3385
+    },
+    {
+      "prn": 17,
+      "metric": 39.83,
+      "doppler_hz": 9951.3,
+      "code_samples": 400.223,
+      "code_phase_chips": 102.357
+    },
+    {
+      "prn": 11,
+      "metric": 39.65,
+      "doppler_hz": 5469.2,
+      "code_samples": 352.122,
+      "code_phase_chips": 90.0552
+    },
+    {
+      "prn": 20,
+      "metric": 32.16,
+      "doppler_hz": 8336.8,
+      "code_samples": 1249.059,
+      "code_phase_chips": 319.4468
+    },
+    {
+      "prn": 13,
+      "metric": 11.17,
+      "doppler_hz": 12053.0,
+      "code_samples": 2350.753,
+      "code_phase_chips": 601.2051
+    }
+  ],
+  "slope_x_FL1": 0.9995702147576955,
+  "K_ppm": 0.012572605951395246,
+  "residual_ppm": [
+    0.0012863269523784816,
+    -0.0006681774736844582,
+    -0.0010049687676336582,
+    0.0016038552952615198,
+    -0.00021973100995614596,
+    -0.0009973049963538808
+  ],
+  "K_tracker_ppm": 0.010126642339819449,
+  "note": "from acq.py on the I+jQ recording; file Q-negated by make_iq_conj.py, so conj=true (read as I-jQ)"
+}

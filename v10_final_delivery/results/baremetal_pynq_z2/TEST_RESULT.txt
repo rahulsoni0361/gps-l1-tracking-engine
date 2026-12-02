@@ -1,0 +1,69 @@
+GPS L1 C/A tracker - acceptance test result
+date      : 2026-11-13 11:19:53
+mode      : full (5 satellites, 99 s, position fix)
+board     : 192.168.1.10
+
+check                                                      result  measured  |  limit
+recording present (data/cttc_L1_4MHz_IQ.bin, 800,000,000 bytes) PASS    800,000,000 bytes  |  800,000,000 bytes
+board found on the network                                 PASS    192.168.1.10  |  board replies to discovery
+passA: all epochs processed by the board (PRN 1,23,17,11)  PASS    99000 epochs in 216.1 s  |  99000 epochs
+passB: all epochs processed by the board (PRN 20)          PASS    99000 epochs in 218.9 s  |  99000 epochs
+PRN  1: tracking lock (|P| last 1000 ms)                   PASS    0.433  |  > 0.15
+PRN  1: Doppler vs reference (mean | 99.9th pct)           PASS    -1.77 Hz | 2.97 Hz  (1 single epochs > 20 Hz)  |  <= 5 Hz | <= 10 Hz
+PRN 23: tracking lock (|P| last 1000 ms)                   PASS    0.343  |  > 0.15
+PRN 23: Doppler vs reference (mean | 99.9th pct)           PASS    -2.73 Hz | 4.96 Hz  (9 single epochs > 20 Hz)  |  <= 5 Hz | <= 10 Hz
+PRN 17: tracking lock (|P| last 1000 ms)                   PASS    0.272  |  > 0.15
+PRN 17: Doppler vs reference (mean | 99.9th pct)           PASS    -2.48 Hz | 3.32 Hz  (11 single epochs > 20 Hz)  |  <= 5 Hz | <= 10 Hz
+PRN 11: tracking lock (|P| last 1000 ms)                   PASS    0.313  |  > 0.15
+PRN 11: Doppler vs reference (mean | 99.9th pct)           PASS    -1.37 Hz | 1.68 Hz  (0 single epochs > 20 Hz)  |  <= 5 Hz | <= 10 Hz
+PRN 20: tracking lock (|P| last 1000 ms)                   PASS    0.305  |  > 0.15
+PRN 20: Doppler vs reference (mean | 99.9th pct)           PASS    -2.08 Hz | 5.46 Hz  (6 single epochs > 20 Hz)  |  <= 5 Hz | <= 10 Hz
+navigation decode: satellites with ephemeris               PASS    5 of 5  |  5 of 5
+position fixes                                             PASS    93  |  >= 90
+median horizontal error vs published fix                   PASS    15.8 m (95%: 21.4 m)  |  <= 25 m
+
+OVERALL: PASS
+
+---- run log ----
+  [PASS] recording present (data/cttc_L1_4MHz_IQ.bin, 800,000,000 bytes): 800,000,000 bytes   (limit: 800,000,000 bytes)
+finding the board on the network (UDP broadcast, port 8081) ...
+  [PASS] board found on the network: 192.168.1.10   (limit: board replies to discovery)
+
+$ python m4_client.py cttc_L1_4MHz_IQ.bin acq_v10.json passA --host 192.168.1.10 --prns 1,23,17,11 --epochs 99000
+      epoch  95000  PRN1:  +7243.6Hz |P|=0.429  PRN23: +11077.3Hz |P|=0.211  PRN17: +10107.1Hz |P|=0.263  PRN11:  +5646.1Hz |P|=0.337   [208s]
+    streamed 99000 epochs in 216.1 s
+    PRN  1: |P| first1000 0.422  last1000 0.433  fd_final +7264.94
+    PRN 23: |P| first1000 0.386  last1000 0.343  fd_final +11095.88
+    PRN 17: |P| first1000 0.291  last1000 0.272  fd_final +10126.50
+    PRN 11: |P| first1000 0.301  last1000 0.313  fd_final +5665.63
+  [PASS] passA: all epochs processed by the board (PRN 1,23,17,11): 99000 epochs in 216.1 s   (limit: 99000 epochs)
+
+$ python m4_client.py cttc_L1_4MHz_IQ.bin acq_v10.json passB --host 192.168.1.10 --prns 20 --epochs 99000
+      epoch  80000  PRN20:  +8440.4Hz |P|=0.355  PRN20:  +8440.4Hz |P|=0.344  PRN20:  +8440.4Hz |P|=0.344  PRN20:  +8440.4Hz |P|=0.344   [167s]
+      epoch  85000  PRN20:  +8463.2Hz |P|=0.248  PRN20:  +8462.9Hz |P|=0.282  PRN20:  +8463.0Hz |P|=0.279  PRN20:  +8463.0Hz |P|=0.279   [177s]
+      epoch  90000  PRN20:  +8492.8Hz |P|=0.353  PRN20:  +8493.5Hz |P|=0.346  PRN20:  +8493.1Hz |P|=0.355  PRN20:  +8493.1Hz |P|=0.355   [192s]
+      epoch  95000  PRN20:  +8510.6Hz |P|=0.270  PRN20:  +8510.8Hz |P|=0.281  PRN20:  +8510.7Hz |P|=0.268  PRN20:  +8510.7Hz |P|=0.268   [206s]
+    streamed 99000 epochs in 218.9 s
+    PRN 20: |P| first1000 0.299  last1000 0.305  fd_final +8530.17
+  [PASS] passB: all epochs processed by the board (PRN 20): 99000 epochs in 218.9 s   (limit: 99000 epochs)
+  [PASS] PRN  1: tracking lock (|P| last 1000 ms): 0.433   (limit: > 0.15)
+  [PASS] PRN  1: Doppler vs reference (mean | 99.9th pct): -1.77 Hz | 2.97 Hz  (1 single epochs > 20 Hz)   (limit: <= 5 Hz | <= 10 Hz)
+  [PASS] PRN 23: tracking lock (|P| last 1000 ms): 0.343   (limit: > 0.15)
+  [PASS] PRN 23: Doppler vs reference (mean | 99.9th pct): -2.73 Hz | 4.96 Hz  (9 single epochs > 20 Hz)   (limit: <= 5 Hz | <= 10 Hz)
+  [PASS] PRN 17: tracking lock (|P| last 1000 ms): 0.272   (limit: > 0.15)
+  [PASS] PRN 17: Doppler vs reference (mean | 99.9th pct): -2.48 Hz | 3.32 Hz  (11 single epochs > 20 Hz)   (limit: <= 5 Hz | <= 10 Hz)
+  [PASS] PRN 11: tracking lock (|P| last 1000 ms): 0.313   (limit: > 0.15)
+  [PASS] PRN 11: Doppler vs reference (mean | 99.9th pct): -1.37 Hz | 1.68 Hz  (0 single epochs > 20 Hz)   (limit: <= 5 Hz | <= 10 Hz)
+  [PASS] PRN 20: tracking lock (|P| last 1000 ms): 0.305   (limit: > 0.15)
+  [PASS] PRN 20: Doppler vs reference (mean | 99.9th pct): -2.08 Hz | 5.46 Hz  (6 single epochs > 20 Hz)   (limit: <= 5 Hz | <= 10 Hz)
+
+$ python pvt.py all5 pvt.csv
+    
+    93 fixes with 5 satellites
+    median position  lat 41.27485  lon 1.98771  h 75.4 m
+    horizontal error vs published GNSS-SDR fix: median 15.8 m  95% 21.4 m   vertical median -25.4 m
+    epoch-to-epoch scatter (1 sigma): E 4.6 m  N 4.3 m  U 10.9 m
+    saved .\run\pvt.csv
+  [PASS] navigation decode: satellites with ephemeris: 5 of 5   (limit: 5 of 5)
+  [PASS] position fixes: 93   (limit: >= 90)
+  [PASS] median horizontal error vs published fix: 15.8 m (95%: 21.4 m)   (limit: <= 25 m)

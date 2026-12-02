@@ -8,6 +8,17 @@ This repository contains a high-performance, real-time **GPS L1 C/A Baseband Tra
 
 Originally prototyped in High-Level Synthesis (HLS), the entire Digital Signal Processing (DSP) datapath was completely reverse-engineered and rewritten into highly optimized, modular, and cycle-accurate structural VHDL. This migration drastically reduced latency, eliminated black-box state machines, and provided true deterministic, single-cycle integration throughput.
 
+## 📦 Latest release — `v10_final_delivery/` (2026-11-13)
+
+Complete four-channel tracker with bare-metal Ethernet streaming on Zynq-7020 (PYNQ-Z2 and ZedBoard, Vivado/Vitis 2024.1):
+
+- **PL:** four concurrent tracking channels, AXI-Lite config/status, epoch and done interrupts, AXI DMA streaming (DDR → DMA → PL).
+- **PS:** bare-metal lwIP server; the PC streams the IQ recording over Ethernet, the board returns per-epoch correlator telemetry.
+- **PC:** acquisition, float64 reference tracker, nav-message decode and PVT from the hardware telemetry, plus a one-command test (`pc/run_test.py`) that writes PASS/FAIL per check.
+- **Measured on PYNQ-Z2 silicon (bare-metal, 2026-11-13):** 5 satellites × 99 s, every epoch processed, lock on all 5, Doppler within 1.4–2.7 Hz (mean) of the float64 reference, navigation message decoded for 5 of 5. The ZedBoard image is built from the same source and bitstream.
+
+Start with `v10_final_delivery/TESTING.md` (test steps) and `v10_final_delivery/AI-README.md` (full design, rebuild and results documentation). `SHA256SUMS.txt` covers every file. The 800 MB IQ recording is not in git; `data/cttc_L1_4MHz_IQ.bin.json` gives its source and SHA-256.
+
 ## 🧠 Core Architecture (Native VHDL)
 
 The `v4_final_delivery/src_vhdl` directory contains the production-ready IP core. The hardware architecture features:
@@ -31,6 +42,8 @@ Hardware is only as good as the math it computes. To guarantee bit-accuracy, we 
 
 ## 📂 Repository Structure
 
+* `v10_final_delivery/`: **Current release** — four-channel tracker, AXI DMA, interrupts, bare-metal Ethernet server, PC test suite, results and checksums.
+* `v5_g484-1/`: Multi-board (PYNQ-Z2 / ZedBoard clg484) build support.
 * `v4_final_delivery/`: The polished, final delivery folder containing the Native VHDL source code, the Vivado build script, and the Python hardware validation deployment scripts.
 * `v3_hls_to_vhdl/`: The development and staging area where the gap analysis and migration from HLS to VHDL took place. Includes XSim simulation testbenches.
 * `v2/` & `v1/`: Earlier iterations of the DSP architecture (HLS pipelines and initial Python software models).
